@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amigo Secreto 🎁</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎁 Amigo Secreto</h1>
+    <p>Agrega los nombres de los participantes y realiza el sorteo.</p>
+
+    <!-- Formulario para agregar participantes -->
+    <form id="form-participante">
+      <input type="text" id="nombre" placeholder="Escribe un nombre" required>
+      <button type="submit">➕ Agregar</button>
+    </form>
+
+    <!-- Lista de participantes -->
+    <h2>👥 Participantes</h2>
+    <ul id="lista-participantes"></ul>
+
+    <!-- Botón para realizar el sorteo -->
+    <button id="btn-sorteo" class="btn-sorteo">🎲 Realizar sorteo</button>
+
+    <!-- Resultados -->
+    <h2>📜 Resultados</h2>
+    <ul id="lista-resultados"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
